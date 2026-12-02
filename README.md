@@ -13,6 +13,10 @@ Nexo is one Discord bot that does the job of five. You host it yourself, so your
 
 Launch code **NEXO25** gives 25% off on Gumroad until December 8, 2026.
 
+## Try it live
+
+Join the demo server and test every feature before you buy: https://discord.gg/K28mFN255G
+
 ## Watch it
 
 - Full walkthrough (2 min): https://youtu.be/TNXm8kVkXbk
