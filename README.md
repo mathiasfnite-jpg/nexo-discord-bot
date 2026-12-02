@@ -44,6 +44,3 @@ Launch code **NEXO25** gives 25% off on Gumroad until December 8, 2026.
 
 Node.js + discord.js, SQLite. Runs on any VPS or your own PC.
 
-## A note on AI
-
-Nexo was built with heavy help from AI tools, then tested and put together by me.
